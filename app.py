@@ -196,6 +196,7 @@ div[data-testid="stDataFrame"] { border-radius: 10px; overflow: hidden; }
 # ===========================
 # Config
 # ===========================
+# Model Download : https://huggingface.co/zenjay07/retinal_model/resolve/main/retinal_model.keras
 MODEL_PATH         = r"C:\Project\OculusAI\models\retinal_model.keras"
 CLASS_INDICES_PATH = r"C:\Project\OculusAI\models\class_indices.npy"
 IMG_SIZE           = 224
